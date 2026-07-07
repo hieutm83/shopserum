@@ -1,0 +1,1150 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kế hoạch Mở Shop — Serum INOD Ngăn Mùi | TikTok Shop Operating Plan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F6F7F9;
+    --card:#FFFFFF;
+    --border:#E8E8E8;
+    --text:#1A1A1A;
+    --text-secondary:#555555;
+    --text-muted:#888888;
+    --accent:#0F172A;
+    --accent2:#2563EB;
+    --success:#16A34A;
+    --warning:#EA580C;
+    --danger:#DC2626;
+    --success-bg:#EFF9F1;
+    --warning-bg:#FFF4EC;
+    --danger-bg:#FDECEC;
+    --accent2-bg:#EEF3FE;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Barlow', Arial, Helvetica, sans-serif;
+    font-size:15px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{
+    font-family:'Barlow Condensed', Arial, Helvetica, sans-serif;
+    letter-spacing:0.2px;
+    margin:0 0 12px 0;
+    color:var(--accent);
+  }
+  h1{font-size:38px;font-weight:800;line-height:1.1;}
+  h2{font-size:27px;font-weight:700;line-height:1.2;}
+  h3{font-size:20px;font-weight:700;line-height:1.25;}
+  p{margin:0 0 12px 0;color:var(--text);}
+  a{color:var(--accent2);}
+
+  /* ===== HEADER ===== */
+  .site-header{
+    background:var(--accent);
+    color:#fff;
+    padding:22px 40px;
+  }
+  .header-inner{
+    max-width:1400px;
+    margin:0 auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    flex-wrap:wrap;
+    gap:14px;
+  }
+  .header-title-eyebrow{
+    font-family:'Barlow Condensed', sans-serif;
+    font-size:13px;
+    font-weight:600;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    color:#9CA8C4;
+    margin-bottom:4px;
+  }
+  .header-title{
+    font-size:30px;
+    font-weight:800;
+    color:#fff;
+    margin:0;
+  }
+  .header-sub{
+    font-size:14px;
+    color:#B9C2D6;
+    margin-top:4px;
+  }
+  .header-meta{
+    display:flex;
+    gap:28px;
+    text-align:right;
+    flex-wrap:wrap;
+  }
+  .header-meta-item .label{
+    font-size:11px;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    color:#8E9AB8;
+    font-weight:600;
+  }
+  .header-meta-item .value{
+    font-size:15px;
+    font-weight:700;
+    color:#fff;
+    margin-top:2px;
+  }
+  .status-pill{
+    display:inline-block;
+    background:#16A34A;
+    color:#fff;
+    font-size:12px;
+    font-weight:700;
+    padding:4px 12px;
+    border-radius:20px;
+    margin-top:2px;
+  }
+
+  /* ===== NAV ===== */
+  .site-nav{
+    position:sticky;
+    top:0;
+    z-index:100;
+    background:#fff;
+    border-bottom:1px solid var(--border);
+    box-shadow:0 2px 8px rgba(0,0,0,0.04);
+  }
+  .nav-inner{
+    max-width:1400px;
+    margin:0 auto;
+    display:flex;
+    overflow-x:auto;
+    scrollbar-width:none;
+  }
+  .nav-inner::-webkit-scrollbar{display:none;}
+  .site-nav a{
+    white-space:nowrap;
+    padding:15px 18px;
+    font-family:'Barlow Condensed', sans-serif;
+    font-size:15px;
+    font-weight:600;
+    color:var(--text-secondary);
+    text-decoration:none;
+    border-bottom:3px solid transparent;
+    transition:all .15s ease;
+  }
+  .site-nav a:hover{
+    color:var(--accent2);
+    border-bottom-color:var(--accent2);
+    background:#FAFBFF;
+  }
+
+  /* ===== LAYOUT ===== */
+  main{
+    max-width:1400px;
+    margin:0 auto;
+    padding:48px 40px 100px 40px;
+  }
+  section{
+    margin-bottom:72px;
+    scroll-margin-top:70px;
+  }
+  .section-eyebrow{
+    font-family:'Barlow Condensed', sans-serif;
+    font-size:13px;
+    font-weight:700;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    color:var(--accent2);
+    margin-bottom:6px;
+  }
+  .section-head{
+    border-bottom:2px solid var(--accent);
+    padding-bottom:16px;
+    margin-bottom:28px;
+  }
+  .section-desc{
+    color:var(--text-secondary);
+    font-size:15px;
+    max-width:900px;
+  }
+
+  /* ===== EXECUTIVE SUMMARY ===== */
+  .exec-grid{
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap:16px;
+    margin-bottom:24px;
+  }
+  .exec-card{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:6px;
+    padding:22px 20px;
+    border-top:4px solid var(--accent2);
+  }
+  .exec-card .exec-label{
+    font-size:12px;
+    text-transform:uppercase;
+    letter-spacing:0.8px;
+    color:var(--text-muted);
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  .exec-card .exec-value{
+    font-family:'Barlow Condensed', sans-serif;
+    font-size:32px;
+    font-weight:800;
+    color:var(--accent);
+    line-height:1.1;
+  }
+  .exec-card .exec-note{
+    font-size:13px;
+    color:var(--text-secondary);
+    margin-top:6px;
+  }
+  .exec-narrative{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:6px;
+    padding:28px 32px;
+    display:grid;
+    grid-template-columns:1.3fr 1fr;
+    gap:32px;
+    align-items:start;
+  }
+  .exec-narrative .divider-list p{margin-bottom:10px;}
+  .exec-narrative ul{margin:0;padding-left:18px;}
+  .exec-narrative li{margin-bottom:8px;color:var(--text-secondary);}
+
+  /* ===== CALLOUT BOXES ===== */
+  .callout{
+    border-radius:6px;
+    padding:18px 22px;
+    margin:18px 0;
+    border-left:4px solid;
+    display:flex;
+    gap:14px;
+  }
+  .callout .callout-icon{
+    font-family:'Barlow Condensed', sans-serif;
+    font-weight:800;
+    font-size:11px;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    padding:3px 10px;
+    border-radius:4px;
+    height:fit-content;
+    white-space:nowrap;
+  }
+  .callout-body strong{display:block;margin-bottom:4px;font-family:'Barlow Condensed',sans-serif;font-size:16px;}
+  .callout.insight{background:var(--accent2-bg);border-color:var(--accent2);}
+  .callout.insight .callout-icon{background:var(--accent2);color:#fff;}
+  .callout.risk{background:var(--danger-bg);border-color:var(--danger);}
+  .callout.risk .callout-icon{background:var(--danger);color:#fff;}
+  .callout.action{background:var(--warning-bg);border-color:var(--warning);}
+  .callout.action .callout-icon{background:var(--warning);color:#fff;}
+  .callout.success{background:var(--success-bg);border-color:var(--success);}
+  .callout.success .callout-icon{background:var(--success);color:#fff;}
+  .callout p{margin:0;color:var(--text);font-size:14.5px;}
+
+  /* ===== TABLE ===== */
+  .table-wrap{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:6px;
+    overflow:auto;
+    margin:20px 0;
+    max-height:560px;
+  }
+  table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:14px;
+  }
+  thead th{
+    position:sticky;
+    top:0;
+    background:var(--accent);
+    color:#fff;
+    font-family:'Barlow Condensed', sans-serif;
+    font-weight:700;
+    letter-spacing:0.3px;
+    text-align:left;
+    padding:12px 16px;
+    z-index:2;
+    font-size:13.5px;
+    text-transform:uppercase;
+  }
+  tbody td{
+    padding:12px 16px;
+    border-bottom:1px solid var(--border);
+    color:var(--text);
+  }
+  tbody tr:hover{background:#FAFBFC;}
+  tbody tr:last-child td{border-bottom:none;}
+  td.num, th.num{text-align:right; font-variant-numeric:tabular-nums;}
+  td.strong{font-weight:700;color:var(--accent);}
+  .tag{
+    display:inline-block;
+    font-size:11px;
+    font-weight:700;
+    padding:2px 9px;
+    border-radius:20px;
+    text-transform:uppercase;
+    letter-spacing:0.3px;
+  }
+  .tag.hero{background:var(--accent2-bg);color:var(--accent2);}
+  .tag.combo{background:var(--success-bg);color:var(--success);}
+
+  /* ===== IMAGE BLOCK ===== */
+  .image-block{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:8px;
+    padding:18px;
+    margin:20px 0;
+  }
+  .image-block img{
+    width:100%;
+    max-height:480px;
+    object-fit:contain;
+    background:#F3F4F6;
+    border-radius:8px;
+    border:1px solid var(--border);
+    display:block;
+  }
+  .image-fallback-link{
+    display:inline-block;
+    margin-top:8px;
+    font-size:12.5px;
+    color:var(--accent2);
+    text-decoration:none;
+    font-weight:600;
+  }
+  .image-fallback-link:hover{text-decoration:underline;}
+  .image-caption{
+    font-family:'Barlow Condensed', sans-serif;
+    font-size:14px;
+    font-weight:700;
+    color:var(--accent);
+    margin-top:12px;
+  }
+  .image-insight{
+    font-size:13.5px;
+    color:var(--text-secondary);
+    margin-top:6px;
+  }
+  .evidence-row{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:24px;
+    align-items:start;
+    margin:24px 0;
+  }
+  .evidence-row .evidence-text{padding-top:6px;}
+  @media (max-width:980px){ .evidence-row{grid-template-columns:1fr;} }
+
+  /* ===== SKU CARDS ===== */
+  .sku-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:18px;
+    margin-bottom:18px;
+  }
+  .sku-card{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:8px;
+    padding:24px;
+    position:relative;
+  }
+  .sku-card .sku-index{
+    font-family:'Barlow Condensed', sans-serif;
+    font-size:12px;
+    font-weight:700;
+    color:var(--accent2);
+    text-transform:uppercase;
+    letter-spacing:1px;
+    margin-bottom:6px;
+  }
+  .sku-card h3{margin-bottom:4px;}
+  .sku-card .sku-insight{
+    font-size:13.5px;
+    color:var(--text-secondary);
+    font-style:italic;
+    margin-bottom:14px;
+    border-bottom:1px dashed var(--border);
+    padding-bottom:14px;
+  }
+  .sku-card .sku-price{
+    font-family:'Barlow Condensed', sans-serif;
+    font-size:26px;
+    font-weight:800;
+    color:var(--accent);
+  }
+  .sku-card .sku-margin{
+    font-size:13px;
+    color:var(--success);
+    font-weight:600;
+    margin-top:2px;
+  }
+  .sku-card.combo{border-top:4px solid var(--success);}
+  .sku-card.single{border-top:4px solid var(--accent2);}
+
+  /* ===== KOC / TEAM CARDS ===== */
+  .team-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
+    margin:20px 0;
+  }
+  .team-card{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:8px;
+    padding:22px;
+  }
+  .team-card .team-role{
+    font-family:'Barlow Condensed', sans-serif;
+    font-weight:800;
+    font-size:19px;
+    color:var(--accent);
+  }
+  .team-card .team-kpi{
+    margin-top:10px;
+    font-size:13.5px;
+    color:var(--text-secondary);
+  }
+  .team-card .team-kpi b{color:var(--text);}
+
+  /* ===== VOUCHER STRIP ===== */
+  .voucher-strip{
+    background:linear-gradient(90deg, var(--accent) 0%, #1E2A47 100%);
+    color:#fff;
+    border-radius:8px;
+    padding:28px 32px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:24px;
+    flex-wrap:wrap;
+    margin:20px 0;
+  }
+  .voucher-strip .voucher-amount{
+    font-family:'Barlow Condensed', sans-serif;
+    font-size:44px;
+    font-weight:800;
+  }
+  .voucher-strip .voucher-detail{max-width:640px;font-size:14px;color:#C9D2E8;}
+  .voucher-strip .voucher-label{font-size:12px;text-transform:uppercase;letter-spacing:1.5px;color:#9CA8C4;font-weight:600;}
+
+  /* ===== TIMELINE ===== */
+  .timeline{
+    border-left:3px solid var(--border);
+    margin-left:10px;
+    padding-left:28px;
+  }
+  .timeline-item{
+    position:relative;
+    padding-bottom:28px;
+  }
+  .timeline-item:last-child{padding-bottom:0;}
+  .timeline-item::before{
+    content:'';
+    position:absolute;
+    left:-34px;
+    top:4px;
+    width:12px;
+    height:12px;
+    border-radius:50%;
+    background:var(--accent2);
+    border:3px solid #fff;
+    box-shadow:0 0 0 1px var(--border);
+  }
+  .timeline-item .tl-week{
+    font-family:'Barlow Condensed', sans-serif;
+    font-weight:700;
+    font-size:12px;
+    color:var(--accent2);
+    text-transform:uppercase;
+    letter-spacing:1px;
+  }
+  .timeline-item h3{margin:4px 0 6px 0;}
+  .timeline-item .tl-target{
+    display:inline-block;
+    background:var(--success-bg);
+    color:var(--success);
+    font-size:12.5px;
+    font-weight:700;
+    padding:2px 10px;
+    border-radius:20px;
+    margin-bottom:8px;
+  }
+
+  /* ===== FOOTER ===== */
+  .site-footer{
+    border-top:1px solid var(--border);
+    padding:28px 40px;
+    text-align:center;
+    color:var(--text-muted);
+    font-size:12.5px;
+  }
+
+  @media (max-width:1100px){
+    .exec-grid{grid-template-columns:repeat(2,1fr);}
+    .sku-grid, .team-grid{grid-template-columns:1fr;}
+    .exec-narrative{grid-template-columns:1fr;}
+  }
+  @media (max-width:640px){
+    .exec-grid{grid-template-columns:1fr;}
+    main{padding:28px 18px 80px 18px;}
+    .site-header{padding:18px 18px;}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div>
+      <div class="header-title-eyebrow">Ecommerce Operating Plan — TikTok Shop</div>
+      <h1 class="header-title">Serum INOD Ngăn Mùi</h1>
+      <div class="header-sub">Kế hoạch mở shop mới · Danh mục Khử mùi · Dựa trên Benchmark @hoangphihuyen</div>
+    </div>
+    <div class="header-meta">
+      <div class="header-meta-item">
+        <div class="label">Ngày cập nhật</div>
+        <div class="value">07/07/2026</div>
+      </div>
+      <div class="header-meta-item">
+        <div class="label">Phiên bản</div>
+        <div class="value">V1 — 5 SKU Model</div>
+      </div>
+      <div class="header-meta-item">
+        <div class="label">Trạng thái</div>
+        <div class="status-pill">SẴN SÀNG TRIỂN KHAI</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="#tong-quan">Tổng quan</a>
+    <a href="#benchmark">Phân tích Benchmark</a>
+    <a href="#san-pham">Cấu trúc 5 SKU</a>
+    <a href="#voucher">Giá & Voucher</a>
+    <a href="#koc">Chiến lược KOC</a>
+    <a href="#content">Content Inhouse</a>
+    <a href="#roadmap">Roadmap Tháng 1</a>
+    <a href="#tai-chinh">Tài chính</a>
+  </div>
+</nav>
+
+<main>
+
+  <!-- ============ EXECUTIVE SUMMARY ============ -->
+  <section id="tong-quan">
+    <div class="section-head">
+      <div class="section-eyebrow">Phần 1</div>
+      <h2>Tổng quan Kế hoạch</h2>
+      <p class="section-desc">Shop mới trong ngành hàng Chăm sóc cá nhân — Khử mùi, lấy Serum INOD làm sản phẩm chủ lực (Hero SKU), triển khai mô hình 5 SKU với 3 góc tiếp cận khách hàng khác nhau nhằm tối đa hoá diện phủ tệp khách và tối ưu thuật toán TikTok Shop.</p>
+    </div>
+
+    <div class="exec-grid">
+      <div class="exec-card">
+        <div class="exec-label">Mô hình sản phẩm</div>
+        <div class="exec-value">5 SKU</div>
+        <div class="exec-note">3 đơn lẻ (299k) · 1 combo 2 (598k) · 1 combo 3 (897k)</div>
+      </div>
+      <div class="exec-card" style="border-top-color:var(--success)">
+        <div class="exec-label">Voucher tháng đầu</div>
+        <div class="exec-value">-50.000đ</div>
+        <div class="exec-note">Áp dụng riêng cho khách hàng mới</div>
+      </div>
+      <div class="exec-card" style="border-top-color:var(--warning)">
+        <div class="exec-label">Lực lượng KOC</div>
+        <div class="exec-value">&gt;34 người</div>
+        <div class="exec-note">1 KOC lớn · 3 Chuyên gia · &gt;30 KOC freecast</div>
+      </div>
+      <div class="exec-card" style="border-top-color:var(--danger)">
+        <div class="exec-label">Biên LN trung bình</div>
+        <div class="exec-value">~62%</div>
+        <div class="exec-note">Trước Ads, đơn từ kênh chính</div>
+      </div>
+    </div>
+
+    <div class="exec-narrative">
+      <div class="divider-list">
+        <h3>Luận điểm chiến lược</h3>
+        <p>Benchmark @hoangphihuyen chứng minh Serum INOD là sản phẩm có sức mua đã được kiểm chứng: <strong>326,39tr doanh thu / 30 ngày</strong>, chiếm 85,7% tổng doanh thu shop, đến từ đúng 1 SKU và 1 video chủ lực. Đây là tín hiệu thị trường mạnh — nhưng cũng là điểm rủi ro: toàn bộ mô hình gốc phụ thuộc vào 1 kênh, 1 sản phẩm, 1 nhà sáng tạo.</p>
+        <p>Kế hoạch này giữ nguyên "chân lý sản phẩm" (Serum ngăn mùi, khô thoáng) nhưng phân hoá thành 3 insight bán hàng khác nhau trên cùng công thức lõi, đồng thời bổ sung combo 3 hộp để nâng biên lợi nhuận và AOV — điều mà shop gốc chưa khai thác (combo hiện chỉ chiếm 2–5 đơn/tháng theo dữ liệu benchmark).</p>
+      </div>
+      <div>
+        <h3>Trụ cột triển khai</h3>
+        <ul>
+          <li><strong>Sản phẩm:</strong> 5 SKU phân hoá insight, giá cố định theo benchmark thị trường</li>
+          <li><strong>Traffic:</strong> Video Shopping Ads là động cơ chính (đã chứng minh 97,76% doanh thu)</li>
+          <li><strong>Affiliate:</strong> Đội hình &gt;34 KOC theo mô hình tháp — 1 lớn, 3 chuyên gia, &gt;30 freecast (ưu tiên KOC đã từng làm video Serum INOD cho @hoangphihuyen)</li>
+          <li><strong>Trust:</strong> Content inhouse công khai giấy tờ, kiểm nghiệm sản phẩm</li>
+          <li><strong>Khuyến mãi:</strong> Voucher 50k khách mới — công cụ phá băng tháng đầu</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="callout insight">
+      <div class="callout-icon">Insight</div>
+      <div class="callout-body">
+        <strong>Video là động cơ doanh thu, không phải livestream</strong>
+        <p>Theo dữ liệu kênh @hoangphihuyen, doanh thu từ video chiếm <strong>97,26%</strong> tổng doanh thu 30 ngày, trong khi livestream chỉ đóng góp 1,71%. Ngân sách sản xuất nội dung và ads cần dồn trọng tâm vào Video Shopping Ads thay vì đầu tư dàn trải cho livestream.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BENCHMARK ANALYSIS WITH IMAGES ============ -->
+  <section id="benchmark">
+    <div class="section-head">
+      <div class="section-eyebrow">Phần 2</div>
+      <h2>Phân tích Benchmark — @hoangphihuyen</h2>
+      <p class="section-desc">Toàn bộ giả định về giá, KPI creator và phân bổ traffic trong kế hoạch này được suy ra trực tiếp từ dữ liệu vận hành thực tế của kênh dẫn đầu ngành hàng.</p>
+    </div>
+
+    <div class="evidence-row">
+      <div>
+        <div class="image-block">
+          <img src="1.png" alt="Ảnh benchmark Kalodata" loading="lazy" decoding="async">
+          <a class="image-fallback-link" href="https://drive.google.com/file/d/1mpsNQAIc8mjU1MlG8KIubCuiqLEcG-Pa/view" target="_blank" rel="noopener">Mở ảnh gốc trên Google Drive ↗</a>
+          <div class="image-caption">Ảnh 1 — Tổng quan kênh @hoangphihuyen (30 ngày)</div>
+        </div>
+      </div>
+      <div class="evidence-text">
+        <h3>Cấu trúc doanh thu kênh gốc</h3>
+        <p>Kênh 791,4k followers tạo <strong>380,67tr doanh thu / 30 ngày</strong>, nhưng đang mất người theo dõi (-700, tương đương -23/ngày) — dấu hiệu nội dung bán hàng nặng ads, chưa tối ưu tương tác tự nhiên.</p>
+        <p>Cấu trúc: Video 97,26% · Live 1,71% · Giỏ hàng & khác 1,03%. Đơn giá bình quân toàn kênh 324,52k — cao hơn giá niêm yết 299k do có combo trộn vào.</p>
+        <div class="callout risk" style="margin-top:14px;">
+          <div class="callout-icon">Risk</div>
+          <div class="callout-body"><p>Followers giảm trong khi doanh thu tăng cho thấy mô hình đang "đốt" uy tín kênh để lấy đơn ngắn hạn. Shop mới cần cân bằng giữa content bán hàng và content xây dựng trust ngay từ đầu.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="evidence-row">
+      <div class="evidence-text">
+        <h3>Video là tài sản cốt lõi — không phải chiến dịch ngắn hạn</h3>
+        <p>91 video được sản xuất cho riêng sản phẩm Serum INOD trong 30 ngày, nhưng video #1 <em>"Video này Huyền bán hàng a"</em> đăng từ 01/08/2025 vẫn tạo ra <strong>244,32tr</strong> — chiếm 64,2% tổng doanh thu shop, gần 1 năm sau ngày đăng.</p>
+        <p>Kết luận: đây là mô hình <strong>"1 video nuôi cả shop"</strong> — một video evergreen được nuôi ads liên tục thay vì chạy nhiều chiến dịch ngắn hạn. Top 2 video chiếm 75,6% tổng doanh thu.</p>
+      </div>
+      <div>
+        <div class="image-block">
+          <img src="2.png" alt="Ảnh benchmark Kalodata" loading="lazy" decoding="async">
+          <a class="image-fallback-link" href="https://drive.google.com/file/d/1nTd4y1ZHLkIWOKYg9XEetxPf4JzXjVCT/view" target="_blank" rel="noopener">Mở ảnh gốc trên Google Drive ↗</a>
+          <div class="image-caption">Ảnh 2 — Video &amp; Quảng cáo chi tiết sản phẩm Serum INOD (91 video)</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="evidence-row">
+      <div>
+        <div class="image-block">
+          <img src="3.png" alt="Ảnh benchmark Kalodata" loading="lazy" decoding="async">
+          <a class="image-fallback-link" href="https://drive.google.com/file/d/1QhCub9uPD61sLs_mNaDwNezTj0K5WPUo/view" target="_blank" rel="noopener">Mở ảnh gốc trên Google Drive ↗</a>
+          <div class="image-caption">Ảnh 3 — Nhà sáng tạo cho sản phẩm Serum INOD (21 nhà sáng tạo)</div>
+        </div>
+      </div>
+      <div class="evidence-text">
+        <h3>Rủi ro tập trung 1 nguồn affiliate</h3>
+        <p>@hoangphihuyen (chủ kênh) chiếm <strong>96,5%</strong> doanh thu creator; 20 nhà sáng tạo còn lại cộng lại chỉ tạo ra 3,5%. Tỷ lệ chuyển đổi toàn bộ nhóm creator: 57,14% — nghĩa là gần 43% nhà sáng tạo được mời tham gia không tạo ra đơn hàng nào.</p>
+        <p>Đây chính là lý do kế hoạch này thiết kế đội hình KOC theo tháp 3 tầng (Phần 5) thay vì phụ thuộc một gương mặt duy nhất.</p>
+      </div>
+    </div>
+
+    <div class="evidence-row">
+      <div class="evidence-text">
+        <h3>Định giá &amp; hoa hồng tham chiếu</h3>
+        <p>Giá bán niêm yết trên sàn: <strong>326,96k</strong>, hoa hồng affiliate hiện tại chỉ 7% — thấp, khiến creator thiếu động lực đẩy đơn. Rating sản phẩm 4.5/5, phí vận chuyển 0đ (free ship toàn bộ).</p>
+        <p>Tỷ lệ chuyển đổi nhà sáng tạo cho riêng sản phẩm này đạt 57,14%, độ tập trung doanh số vào nhóm sáng tạo trợ lực đạt 98% — xác nhận đây là mô hình bán hàng qua nội dung, không phải organic search.</p>
+      </div>
+      <div>
+        <div class="image-block">
+          <img src="4.png" alt="Ảnh benchmark Kalodata" loading="lazy" decoding="async">
+          <a class="image-fallback-link" href="https://drive.google.com/file/d/1oaVVmofr7HlWqVw7uiUj-SHrN8BOGN2v/view" target="_blank" rel="noopener">Mở ảnh gốc trên Google Drive ↗</a>
+          <div class="image-caption">Ảnh 4 — Trang chi tiết sản phẩm "Serum inod Ngăn mùi, khô thoáng, thơm tho"</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="evidence-row">
+      <div>
+        <div class="image-block">
+          <img src="5.png" alt="Ảnh benchmark Kalodata" loading="lazy" decoding="async">
+          <a class="image-fallback-link" href="https://drive.google.com/file/d/1op9MBi3t2wrM31vMu-DfVkHXlBhqhdU0/view" target="_blank" rel="noopener">Mở ảnh gốc trên Google Drive ↗</a>
+          <div class="image-caption">Ảnh 5 — Bảng xếp hạng Sản phẩm toàn shop (29 sản phẩm)</div>
+        </div>
+      </div>
+      <div class="evidence-text">
+        <h3>Combo là cơ hội chưa khai thác</h3>
+        <p>SKU đơn lẻ chiếm 85,7% doanh thu shop; các combo (2 hộp, 5 hộp) chỉ bán được 2–5 đơn/30 ngày dù đơn giá bình quân combo cao gấp 2–4 lần SKU đơn (từ 627k đến 1,43tr). Đây là bằng chứng cho thấy combo chưa từng được đẩy mạnh qua KOC hay ads — là dư địa tăng AOV rõ ràng cho shop mới.</p>
+      </div>
+    </div>
+
+    <div class="evidence-row">
+      <div class="evidence-text">
+        <h3>Top video nội sàn — mẫu tham chiếu cho KOC</h3>
+        <p>Bảng xếp hạng Top 10 Video &amp; Quảng cáo toàn shop khẳng định lại: video #1 (244,32tr, 668,67k views) và video #2 (43,48tr, 76,85k views) là 2 video mang cấu trúc nội dung được dùng làm <strong>mẫu brief chuẩn cho KOC</strong> ở Phần 6.</p>
+      </div>
+      <div>
+        <div class="image-block">
+          <img src="6.png" alt="Ảnh benchmark Kalodata" loading="lazy" decoding="async">
+          <a class="image-fallback-link" href="https://drive.google.com/file/d/1P09Xy5e7EwjK2oTG4aZdbzzPhLzBW_Nx/view" target="_blank" rel="noopener">Mở ảnh gốc trên Google Drive ↗</a>
+          <div class="image-caption">Ảnh 6 — Top 10 Video &amp; Quảng cáo toàn shop (49 sản phẩm)</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="evidence-row">
+      <div>
+        <div class="image-block">
+          <img src="7.png" alt="Ảnh benchmark Kalodata" loading="lazy" decoding="async">
+          <a class="image-fallback-link" href="https://drive.google.com/file/d/1g1Pp9PPjQdi-PoQuT3JRiwXPKzOKf8TO/view" target="_blank" rel="noopener">Mở ảnh gốc trên Google Drive ↗</a>
+          <div class="image-caption">Ảnh 7 — Bảng Livestream sản phẩm Serum INOD (28 phiên)</div>
+        </div>
+      </div>
+      <div class="evidence-text">
+        <h3>Livestream: kênh phụ trợ, không phải trọng tâm</h3>
+        <p>Phiên live lớn nhất của kênh chính chỉ tạo 3,60tr (11 đơn trong gần 3 giờ); các creator vệ tinh khác mỗi phiên chỉ chốt 1 đơn (~299k). Kế hoạch này xếp livestream vào vai trò hỗ trợ ra mắt sản phẩm mới và chăm sóc khách cũ, không đặt KPI doanh thu cao cho kênh này trong tháng đầu.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 5 SKU STRUCTURE ============ -->
+  <section id="san-pham">
+    <div class="section-head">
+      <div class="section-eyebrow">Phần 3</div>
+      <h2>Cấu trúc 5 SKU</h2>
+      <p class="section-desc">Cùng một công thức lõi (Serum ngăn mùi, khô thoáng, thơm tho) được phân hoá thành 3 góc insight bán hàng khác nhau nhằm mở rộng đối tượng tiếp cận và tránh phụ thuộc vào một nhóm nội dung duy nhất — đúng như bài học rút ra từ rủi ro tập trung của benchmark.</p>
+    </div>
+
+    <h3>3 SKU đơn lẻ — 3 Insight khác nhau</h3>
+    <div class="sku-grid">
+      <div class="sku-card single">
+        <div class="sku-index">SKU 01 · Insight — Nỗi đau xã hội</div>
+        <h3>Serum INOD — Ngăn Mùi, Khô Thoáng, Thơm Tho</h3>
+        <div class="sku-insight">Định vị theo pain point trực diện: mất tự tin vì mùi cơ thể trong giao tiếp, công sở, hẹn hò. Bám sát nguyên bản đã được thị trường kiểm chứng (326,39tr/30 ngày).</div>
+        <div class="sku-price">299.000đ</div>
+        <div class="sku-margin">Biên LN kênh chính: 61,79%</div>
+      </div>
+      <div class="sku-card single">
+        <div class="sku-index">SKU 02 · Insight — Tự tin vận động</div>
+        <h3>Serum INOD — Khô Thoáng Cả Ngày Vận Động</h3>
+        <div class="sku-insight">Định vị theo lifestyle năng động: gym, thể thao, đi làm cả ngày không lo ướt/hôi. Nhắm nhóm khách trẻ, thường xuyên vận động, ưu tiên cảm giác khô thoáng hơn là mùi hương.</div>
+        <div class="sku-price">299.000đ</div>
+        <div class="sku-margin">Biên LN kênh chính: 61,79%</div>
+      </div>
+      <div class="sku-card single">
+        <div class="sku-index">SKU 03 · Insight — An toàn &amp; dịu nhẹ</div>
+        <h3>Serum INOD — Công Thức Dịu Nhẹ, An Toàn Da Nhạy Cảm</h3>
+        <div class="sku-insight">Định vị theo trục an toàn — thành phần thảo dược, có kiểm nghiệm, phù hợp da nhạy cảm. Nhắm nhóm khách quan tâm thành phần, dễ bị thuyết phục bởi bằng chứng khoa học và giấy tờ công bố.</div>
+        <div class="sku-price">299.000đ</div>
+        <div class="sku-margin">Biên LN kênh chính: 61,79%</div>
+      </div>
+    </div>
+
+    <h3>2 SKU Combo — Tăng AOV</h3>
+    <div class="sku-grid">
+      <div class="sku-card combo">
+        <div class="sku-index">SKU 04 · Combo tiết kiệm</div>
+        <h3>Combo 2 Hộp Serum INOD</h3>
+        <div class="sku-insight">Dùng đủ 2 tháng — mức giá kéo AOV lên gần gấp đôi so với SKU đơn, đồng thời tạo cảm giác "mua trước dùng dần" giảm rào cản tái mua.</div>
+        <div class="sku-price">598.000đ</div>
+        <div class="sku-margin">Biên LN kênh chính: 62,29%</div>
+      </div>
+      <div class="sku-card combo">
+        <div class="sku-index">SKU 05 · Combo trọn gói</div>
+        <h3>Combo 3 Hộp Serum INOD</h3>
+        <div class="sku-insight">Dành cho khách đã tin tưởng sau lần mua đầu hoặc mua tặng theo nhóm/gia đình. Đây là SKU chưa từng được đẩy mạnh ở benchmark gốc — dư địa tăng AOV rõ ràng nhất.</div>
+        <div class="sku-price">897.000đ</div>
+        <div class="sku-margin">Biên LN kênh chính: 62,46%</div>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>SKU</th>
+            <th>Vai trò</th>
+            <th class="num">Giá bán</th>
+            <th class="num">Cost</th>
+            <th class="num">LN/đơn — Kênh chính</th>
+            <th class="num">LN/đơn — Affiliate (TTLK 10%)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="strong">SKU 01 — Ngăn mùi <span class="tag hero">Hero</span></td>
+            <td>Hero SKU — dẫn traffic chính</td>
+            <td class="num">299.000đ</td>
+            <td class="num">35.000đ</td>
+            <td class="num">184.755đ (61,79%)</td>
+            <td class="num">154.855đ (51,79%)</td>
+          </tr>
+          <tr>
+            <td class="strong">SKU 02 — Tự tin vận động</td>
+            <td>Mở rộng tệp khách năng động</td>
+            <td class="num">299.000đ</td>
+            <td class="num">35.000đ</td>
+            <td class="num">184.755đ (61,79%)</td>
+            <td class="num">154.855đ (51,79%)</td>
+          </tr>
+          <tr>
+            <td class="strong">SKU 03 — An toàn dịu nhẹ</td>
+            <td>Chốt khách quan tâm thành phần/trust</td>
+            <td class="num">299.000đ</td>
+            <td class="num">35.000đ</td>
+            <td class="num">184.755đ (61,79%)</td>
+            <td class="num">154.855đ (51,79%)</td>
+          </tr>
+          <tr>
+            <td class="strong">SKU 04 — Combo 2 hộp <span class="tag combo">Combo</span></td>
+            <td>Trade-up — tăng AOV</td>
+            <td class="num">598.000đ</td>
+            <td class="num">70.000đ</td>
+            <td class="num">372.510đ (62,29%)</td>
+            <td class="num">312.710đ (52,29%)</td>
+          </tr>
+          <tr>
+            <td class="strong">SKU 05 — Combo 3 hộp <span class="tag combo">Combo</span></td>
+            <td>Trọn gói — biên lợi nhuận cao nhất</td>
+            <td class="num">897.000đ</td>
+            <td class="num">105.000đ</td>
+            <td class="num">560.265đ (62,46%)</td>
+            <td class="num">470.565đ (52,46%)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout action">
+      <div class="callout-icon">Action</div>
+      <div class="callout-body">
+        <strong>Không tách 3 sản phẩm vật lý riêng biệt</strong>
+        <p>3 SKU đơn lẻ dùng chung công thức, chỉ khác tên gọi, ảnh bìa và mô tả theo từng insight. Điều này giúp shop xuất hiện ở nhiều cụm từ khoá tìm kiếm khác nhau trên TikTok Shop mà không cần phát triển sản phẩm mới, đồng thời cho phép A/B test insight nào bán chạy nhất trước khi dồn ngân sách ads.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VOUCHER ============ -->
+  <section id="voucher">
+    <div class="section-head">
+      <div class="section-eyebrow">Phần 4</div>
+      <h2>Chính sách Giá &amp; Voucher</h2>
+      <p class="section-desc">Giá bán giữ nguyên theo mức đã được thị trường kiểm chứng qua benchmark. Voucher khách mới là công cụ phá băng duy nhất trong tháng đầu, không áp dụng khuyến mãi tràn lan để bảo vệ biên lợi nhuận.</p>
+    </div>
+
+    <div class="voucher-strip">
+      <div>
+        <div class="voucher-label">Chương trình tháng đầu</div>
+        <div class="voucher-amount">Giảm 50.000đ</div>
+        <div class="voucher-detail" style="margin-top:6px;">Áp dụng cho khách hàng mới (chưa từng mua tại shop), không giới hạn SKU. Mục tiêu: hạ rào cản dùng thử, thúc đẩy đơn hàng đầu tiên trong giai đoạn shop chưa có review/rating.</div>
+      </div>
+      <div style="text-align:right;">
+        <div class="voucher-label">Điều kiện</div>
+        <div style="font-size:15px;font-weight:700;margin-top:4px;">Khách mới · Tháng 1 · Mọi SKU</div>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>SKU</th>
+            <th class="num">Giá gốc</th>
+            <th class="num">Giá sau voucher (khách mới)</th>
+            <th class="num">LN/đơn sau voucher</th>
+            <th class="num">Biên LN sau voucher</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>SKU 01/02/03 — Đơn lẻ</td>
+            <td class="num">299.000đ</td>
+            <td class="num">249.000đ</td>
+            <td class="num">134.755đ</td>
+            <td class="num">45,07%</td>
+          </tr>
+          <tr>
+            <td>SKU 04 — Combo 2</td>
+            <td class="num">598.000đ</td>
+            <td class="num">548.000đ</td>
+            <td class="num">322.510đ</td>
+            <td class="num">53,93%</td>
+          </tr>
+          <tr>
+            <td>SKU 05 — Combo 3</td>
+            <td class="num">897.000đ</td>
+            <td class="num">847.000đ</td>
+            <td class="num">510.265đ</td>
+            <td class="num">56,89%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout insight">
+      <div class="callout-icon">Insight</div>
+      <div class="callout-body">
+        <strong>Voucher vẫn giữ biên lợi nhuận dương ở mọi SKU</strong>
+        <p>Ngay cả khi trừ voucher 50k, biên lợi nhuận thấp nhất (SKU đơn lẻ) vẫn đạt 45,07% — cao hơn nhiều so với ngưỡng an toàn tối thiểu của ngành hàng TMĐT (thường 15–20%). Voucher nên giới hạn theo ngân sách (ví dụ: 200 lượt/tháng) để kiểm soát chi phí, ưu tiên phân phối qua link KOC nhằm gắn liền hiệu quả voucher với hiệu quả affiliate.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ KOC STRATEGY ============ -->
+  <section id="koc">
+    <div class="section-head">
+      <div class="section-eyebrow">Phần 5</div>
+      <h2>Chiến lược KOC — Đội hình tháp 3 tầng</h2>
+      <p class="section-desc">Khắc phục rủi ro tập trung của benchmark gốc (96,5% doanh thu creator đến từ 1 người). Toàn bộ &gt;34 KOC sử dụng chung mẫu nội dung dựa trên video có doanh thu cao nhất từng ghi nhận trên thị trường.</p>
+    </div>
+
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="team-role">1 KOC Lớn</div>
+        <div class="team-kpi">Nhân vật chính xuất hiện trong video bán hàng + livestream, đóng vai trò tương tự @hoangphihuyen.</div>
+        <div class="team-kpi"><b>KPI:</b> 4 video/tháng · 2 phiên live/tuần</div>
+        <div class="team-kpi"><b>Vai trò:</b> Mở khoá SKU 01 (insight nỗi đau xã hội) — bám sát mẫu video top doanh thu</div>
+      </div>
+      <div class="team-card">
+        <div class="team-role">3 Chuyên gia</div>
+        <div class="team-kpi">Tạo nội dung mang tính chuyên môn (dược sĩ/chuyên gia chăm sóc cơ thể), xây trust cho SKU 03.</div>
+        <div class="team-kpi"><b>KPI mỗi người:</b> 2 video/tháng · 1 phiên live/tuần</div>
+        <div class="team-kpi"><b>Vai trò:</b> Dẫn dắt SKU 03 (insight an toàn/dịu nhẹ) kết hợp content giấy tờ sản phẩm</div>
+      </div>
+      <div class="team-card">
+        <div class="team-role">&gt;30 KOC Freecast</div>
+        <div class="team-kpi">Nano-creator tạo UGC số lượng lớn, phủ rộng nhiều nhóm đối tượng và insight. Quy mô tăng gấp 3 lần so với đề xuất ban đầu (10 → &gt;30) nhằm bù đắp cho việc shop mới chưa có review/rating tích luỹ.</div>
+        <div class="team-kpi"><b>Ưu tiên tuyển chọn:</b> Danh sách 21 nhà sáng tạo đã từng tạo nội dung cho Serum INOD trên kênh @hoangphihuyen (theo dữ liệu Kalodata, Ảnh 3) — đặc biệt các creator đã có video/live ra đơn thật (@huevuive0, @kieu.anh1989, @anthii_131, @phuonganh04012, @quetruong98, @hien9198, @dangthimui87...). Nhóm này đã quen thao tác sản phẩm, rút ngắn thời gian brief và có xác suất chuyển đổi cao hơn KOC hoàn toàn mới.</div>
+        <div class="team-kpi"><b>KPI mỗi người:</b> 2 video/tháng, không bắt buộc livestream</div>
+        <div class="team-kpi"><b>Vai trò:</b> Test đồng thời cả 3 insight (SKU 01/02/03), tìm góc content thắng mới</div>
+      </div>
+    </div>
+
+    <div class="callout insight">
+      <div class="callout-icon">Insight</div>
+      <div class="callout-body">
+        <strong>Vì sao mở rộng lên &gt;30 freecast ngay tháng 1?</strong>
+        <p>Benchmark cho thấy 21 nhà sáng tạo từng tham gia bán Serum INOD, nhưng tỷ lệ chuyển đổi toàn nhóm chỉ 57,14% (Ảnh 3) — nghĩa là gần một nửa không tạo ra đơn hàng. Ưu tiên mời lại chính các KOC đã từng làm nội dung cho sản phẩm gốc giúp giảm rủi ro "chuyển đổi bằng 0" vì họ đã hiểu sản phẩm, đồng thời mở rộng số lượng lên &gt;30 để bù cho tỷ lệ kích hoạt thực tế thường chỉ đạt 50–60%.</p>
+      </div>
+    </div>
+
+    <h3>Mẫu Brief Video — dựa trên Video doanh thu cao nhất thị trường</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Yếu tố kịch bản</th>
+            <th>Tham chiếu từ video top doanh thu (244,32tr)</th>
+            <th>Áp dụng cho KOC</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="strong">Mở đầu (Hook)</td>
+            <td>Xuất hiện trực tiếp gương mặt người bán, giọng điệu gần gũi, không kịch bản cứng</td>
+            <td>Bắt buộc quay mặt thật, không dùng giọng đọc AI hoặc voice-over công nghiệp</td>
+          </tr>
+          <tr>
+            <td class="strong">Nội dung chính</td>
+            <td>Nhấn vào trải nghiệm cá nhân trước/sau khi dùng sản phẩm</td>
+            <td>KOC chia sẻ trải nghiệm thật, gắn với đúng insight SKU được phân công</td>
+          </tr>
+          <tr>
+            <td class="strong">Bằng chứng</td>
+            <td>Hiển thị sản phẩm, thao tác sử dụng thực tế trên cơ thể</td>
+            <td>Cận cảnh thao tác dùng sản phẩm ≥ 5 giây, không cắt ghép</td>
+          </tr>
+          <tr>
+            <td class="strong">Độ dài</td>
+            <td>29 giây — ngắn, giữ nhịp nhanh</td>
+            <td>Chuẩn 25–35 giây cho video ads, 45–75 giây cho video storytelling</td>
+          </tr>
+          <tr>
+            <td class="strong">Vòng đời nội dung</td>
+            <td>Video đăng 01/08/2025 vẫn tạo doanh thu gần 1 năm sau nhờ ads liên tục</td>
+            <td>Video đạt ROAS tốt sẽ được nuôi ads dài hạn thay vì bỏ sau vài ngày</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout success">
+      <div class="callout-icon">Recommendation</div>
+      <div class="callout-body">
+        <strong>Nâng hoa hồng Affiliate lên 10%</strong>
+        <p>Benchmark cho thấy hoa hồng 7% không đủ động lực — 43% creator được mời không tạo ra đơn hàng nào (tỷ lệ chuyển đổi chỉ 57,14%). Mức hoa hồng đề xuất cho kế hoạch này là <strong>10%</strong>, đã được tính vào toàn bộ cơ cấu lợi nhuận affiliate ở Phần 3.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ INHOUSE CONTENT / TRUST ============ -->
+  <section id="content">
+    <div class="section-head">
+      <div class="section-eyebrow">Phần 6</div>
+      <h2>Content Inhouse — Xây dựng Trust bằng Giấy tờ Sản phẩm</h2>
+      <p class="section-desc">Song song với content bán hàng do KOC sản xuất, shop tự triển khai một tuyến nội dung riêng nhằm xây uy tín dài hạn — điều mà benchmark gốc hoàn toàn chưa khai thác (không có video nào trong Top 10 nhắc đến giấy tờ, kiểm nghiệm).</p>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Chủ đề video</th>
+            <th>Mục tiêu</th>
+            <th>Định dạng đề xuất</th>
+            <th>Tần suất</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="strong">"Sự thật đằng sau chai serum" — công bố sản phẩm, giấy phép lưu hành</td>
+            <td>Xác thực tính hợp pháp, giảm nghi ngờ "hàng trôi nổi"</td>
+            <td>Quay cận cảnh giấy công bố + voice-over giải thích đơn giản</td>
+            <td>1 video/tháng, ghim trên trang chủ shop</td>
+          </tr>
+          <tr>
+            <td class="strong">"Phiếu kiểm nghiệm thành phần" — bảng thành phần, kết quả kiểm nghiệm an toàn</td>
+            <td>Hỗ trợ trực tiếp insight SKU 03 (an toàn/dịu nhẹ)</td>
+            <td>Infographic động + giấy kiểm nghiệm thật</td>
+            <td>1 video/tháng</td>
+          </tr>
+          <tr>
+            <td class="strong">"Một ngày tại xưởng sản xuất" — quy trình đóng gói, kho vận</td>
+            <td>Tạo cảm giác minh bạch, chuyên nghiệp hoá thương hiệu</td>
+            <td>Behind-the-scenes, không kịch bản, quay thật</td>
+            <td>1 video/tháng</td>
+          </tr>
+          <tr>
+            <td class="strong">"Câu hỏi thường gặp về giấy tờ" — trả lời bình luận nghi ngờ thật</td>
+            <td>Xử lý trực tiếp phản đối (objection handling) trong bình luận</td>
+            <td>Reply video ngắn 15–20 giây</td>
+            <td>Theo nhu cầu — phản hồi trong 48h khi có bình luận nghi vấn</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout risk">
+      <div class="callout-icon">Risk</div>
+      <div class="callout-body">
+        <strong>Shop mới chưa có review — dễ bị nghi ngờ "hàng giả/hàng nhái"</strong>
+        <p>Vì đây là shop mới (khác với @hoangphihuyen đã có 791,4k followers và rating 4.5/5 tích luỹ), nội dung inhouse về giấy tờ và kiểm nghiệm cần triển khai <strong>ngay trong Tuần 1</strong>, song song với content bán hàng — không chờ đến khi có đơn hàng mới xây dựng trust.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ROADMAP THANG 1 ============ -->
+  <section id="roadmap">
+    <div class="section-head">
+      <div class="section-eyebrow">Phần 7</div>
+      <h2>Roadmap Triển khai — Tháng 1</h2>
+      <p class="section-desc">4 tuần khởi động: từ setup shop, onboard KOC, đến go-live và đánh giá kết quả test ban đầu.</p>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="tl-week">Tuần 1</div>
+        <div class="tl-target">Mục tiêu: Setup nền tảng</div>
+        <h3>Đăng ký shop &amp; khởi tạo 5 SKU</h3>
+        <p>Đăng ký TikTok Shop, thiết kế trang chủ/banner, đăng 5 SKU với ảnh sản phẩm ≥5 ảnh/SKU theo từng insight. Mở Affiliate với hoa hồng 10%. Bắt đầu sản xuất video giấy tờ/kiểm nghiệm đầu tiên. Liên hệ 1 KOC lớn và brief theo mẫu video top doanh thu.</p>
+      </div>
+      <div class="timeline-item">
+        <div class="tl-week">Tuần 2</div>
+        <div class="tl-target">Mục tiêu: Onboard KOC</div>
+        <h3>Mở Open Collaboration &amp; chuẩn bị creative</h3>
+        <p>Liên hệ 3 chuyên gia và &gt;30 KOC freecast (ưu tiên 21 creator đã từng làm nội dung Serum INOD cho @hoangphihuyen), gửi mẫu sản phẩm kèm brief riêng theo insight được phân công. Kích hoạt voucher 50k cho khách mới. KOC lớn hoàn thành video #1 theo mẫu chuẩn.</p>
+      </div>
+      <div class="timeline-item">
+        <div class="tl-week">Tuần 3</div>
+        <div class="tl-target">Mục tiêu: Go-live</div>
+        <h3>Video đầu tiên lên sóng, bắt đầu chạy Ads</h3>
+        <p>KOC lớn đăng video #1; đợt đầu ~15/&gt;30 KOC freecast đăng video; 3 chuyên gia bắt đầu quay. Bắt đầu test Video Shopping Ads (VSA) trên 3–5 video khác nhau để tìm video winning cho từng insight.</p>
+      </div>
+      <div class="timeline-item">
+        <div class="tl-week">Tuần 4</div>
+        <div class="tl-target">Mục tiêu: Đánh giá &amp; tối ưu</div>
+        <h3>Xác định video winning, mở rộng ads</h3>
+        <p>Đánh giá ROAS từng video theo từng insight (SKU 01/02/03), tắt các nội dung yếu, dồn ngân sách cho video thắng. KOC lớn livestream phiên đầu tiên. Review hiệu quả voucher khách mới theo tỷ lệ chuyển đổi.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FINANCE ============ -->
+  <section id="tai-chinh">
+    <div class="section-head">
+      <div class="section-eyebrow">Phần 8</div>
+      <h2>Tóm tắt Tài chính — Unit Economics</h2>
+      <p class="section-desc">Cấu trúc chi phí sàn áp dụng chung: Phí giao dịch 6%, Hoa hồng TikTok Shop thường 15,50%, Phí xử lý đơn 3.000đ/đơn, Voucher Xtra 4%, Hoa hồng Affiliate (TTLK) 10% cho đơn qua KOC.</p>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>SKU</th>
+            <th class="num">Giá bán</th>
+            <th class="num">Biên LN — Kênh chính</th>
+            <th class="num">Biên LN — Affiliate</th>
+            <th class="num">Biên LN — Khách mới (có voucher)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>SKU 01/02/03 — Đơn lẻ</td>
+            <td class="num">299.000đ</td>
+            <td class="num">61,79%</td>
+            <td class="num">51,79%</td>
+            <td class="num">45,07%</td>
+          </tr>
+          <tr>
+            <td>SKU 04 — Combo 2</td>
+            <td class="num">598.000đ</td>
+            <td class="num">62,29%</td>
+            <td class="num">52,29%</td>
+            <td class="num">53,93%</td>
+          </tr>
+          <tr>
+            <td>SKU 05 — Combo 3</td>
+            <td class="num">897.000đ</td>
+            <td class="num">62,46%</td>
+            <td class="num">52,46%</td>
+            <td class="num">56,89%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout action">
+      <div class="callout-icon">Action</div>
+      <div class="callout-body">
+        <strong>Ưu tiên đẩy Combo 3 hộp qua nhóm Chuyên gia và KOC lớn</strong>
+        <p>Combo 3 hộp có biên lợi nhuận cao nhất (62,46% kênh chính) và hoàn toàn chưa được khai thác ở benchmark gốc. Đây là SKU nên được nhóm Chuyên gia dẫn dắt bằng nội dung "dùng đủ liệu trình" kết hợp bằng chứng kiểm nghiệm, thay vì chỉ dựa vào giá rẻ để bán.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  Tài liệu vận hành nội bộ — Kế hoạch mở Shop Serum INOD · Cập nhật 07/07/2026 · Dữ liệu benchmark trích xuất từ kênh @hoangphihuyen (Kalodata, 30 ngày 07/06–06/07)
+</footer>
+
+</body>
+</html>
